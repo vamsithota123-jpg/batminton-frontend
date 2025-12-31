@@ -1,0 +1,11 @@
+body {
+  background: #0f172a;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+.navbar {
+  background: linear-gradient(90deg, #ef4444, #f97316);
+  padding: 20px;
+  text-align: center;
+}
